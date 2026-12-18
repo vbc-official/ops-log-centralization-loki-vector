@@ -1,0 +1,17 @@
+{
+  "name": "ops-log-centralization-loki-vector",
+  "displayName": "Tập trung hóa nhật ký hệ thống (Loki/Vector) đáp ứng lưu trữ 1-3 năm",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-log-centralization-loki-vector",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tập trung hóa nhật ký hệ thống (Loki/Vector) đáp ứng lưu trữ 1-3 năm - Thiết kế kiến trúc thu thập và lưu trữ nhật ký tập trung nhẹ nhàng bằng | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-log-centralization-loki-vector cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-log-centralization-loki-vector"
+  ]
+}
